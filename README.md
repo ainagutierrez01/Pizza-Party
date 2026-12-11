@@ -20,4 +20,4 @@ a fast-paced, gesture-controlled cooking game.
 
 ### Presentation
 
-[View the complete project presentation →](docs/pizza-party-presentation.pdf)
+[View the complete project presentation →](https://drive.google.com/file/d/1Kj7BDFMgEaYCrpt6CTGjBhln0epdchIz/view?usp=sharing)
